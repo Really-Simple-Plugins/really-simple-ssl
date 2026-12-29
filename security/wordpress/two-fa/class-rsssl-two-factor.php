@@ -1207,7 +1207,7 @@ class Rsssl_Two_Factor
 			do_action('rsssl_wp_login_failed', $user->user_login, $error);
 
 			// Display the login form with an error message
-			self::login_html( $user, $nonce, $redirect_to, esc_html( $error->get_error_message() ), $provider );
+			self::login_html( $user, $nonce, $redirect_to, $error->get_error_message(), $provider );
 			exit;
 		}
 		// Validate authentication
@@ -1253,7 +1253,7 @@ class Rsssl_Two_Factor
 			$user,
 			$login_nonce,
 			$redirect_to,
-			esc_html__('Invalid verification code.', 'really-simple-ssl'),
+			__('Invalid verification code.', 'really-simple-ssl'),
 			$provider_class
 		);
 	}
