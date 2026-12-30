@@ -308,6 +308,11 @@ function rsssl_upgrade() {
 		}, 1 );
 	}
 
+	// Replace legacy session cookie settings in wp-config.php, which throw an Error when session.upload_progress.enabled is On.
+	if ( $prev_version && version_compare( $prev_version, '9.8.5', '<=' ) ) {
+		RSSSL()->admin->update_secure_cookie_settings();
+	}
+
 	//don't clear on each update.
 	//RSSSL()->admin->clear_admin_notices_cache();
 

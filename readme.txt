@@ -6,7 +6,7 @@ Requires at least: 6.6
 License: GPL2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 9.8.5
+Stable tag: 9.8.6
 
 Easily improve site security with WordPress Hardening, Two-Factor Authentication (2FA), Login Protection, Vulnerability Detection and SSL certificate.
 
@@ -160,6 +160,12 @@ Yes. The plugin enforces HTTPS and handles all necessary redirects, optionally u
 Really Simple Security and WordFence greatly overlap in term of functionality. If you like to use specific features from both plugins, we strongly recommend not to enable similar features twice. The benefit of Really Simple Security is that disabled features don't load any code, so won't have an impact on site performance.
 
 == Changelog ==
+= 9.8.6 - 2027-01-05 =
+* Security: Users required to use 2FA can no longer skip it during onboarding.
+* Fixed: Session cookie settings in wp-config.php no longer cause errors on PHP setups where session upload progress is enabled.
+* Fixed: SSL Labs score snippets on the dashboard no longer resize or shift when hovering over them.
+* Changed: Renamed a 2FA REST API namespace constant for PHP 8.6 compatibility.
+
 = 9.8.5 - 2026-11-24 =
 * Security: When the plugin is network activated, only network admins can now manage its settings.
 * Security: Stricter REST API checks, and user roles are no longer exposed through the REST API.

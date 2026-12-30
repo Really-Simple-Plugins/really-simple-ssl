@@ -1158,6 +1158,7 @@ class rsssl_admin {
 	 * remove secure cookie settings
 	 *
 	 * @since  4.0.10
+	 * @since  9.8.6 Removes only exact known blocks. Leaves empty files and unrelated content unchanged.
 	 *
 	 * @access public
 	 *
@@ -1173,21 +1174,148 @@ class rsssl_admin {
 			return;
 		}
 
+		if ( ! $this->wpconfig_is_writable() ) {
+			return;
+		}
+
 		$wpconfig_path = $this->wpconfig_path();
-		if ( empty( $wpconfig_path ) ) {
+		$wpconfig      = file_get_contents( $wpconfig_path );
+		if ( ! is_string( $wpconfig ) ) {
 			return;
 		}
 
-		if ( ! is_writable( $wpconfig_path ) ) {
+		$patterns = array( $this->secure_cookie_settings_pattern(), $this->legacy_secure_cookie_settings_pattern( true ) );
+		$updated  = preg_replace( $patterns, '', $wpconfig );
+		if ( ! is_string( $updated ) || $updated === $wpconfig ) {
 			return;
 		}
 
-		if ( ! empty( $wpconfig_path ) ) {
-			$wpconfig = file_get_contents( $wpconfig_path );
-			$wpconfig = preg_replace( '/\/\/Begin\s?Really\s?Simple\s?SSL\s?session\s?cookie\s?settings.*?\/\/END\s?Really\s?Simple\s?SSL\s?cookie\s?settings/s', '', $wpconfig );
-			$wpconfig = preg_replace( "/\n+/", "\n", $wpconfig );
-			file_put_contents( $wpconfig_path, $wpconfig, LOCK_EX );
+		file_put_contents( $wpconfig_path, $updated, LOCK_EX );
+	}
+
+	/**
+	 * Replaces known active legacy cookie blocks. Leaves commented-out blocks unchanged.
+	 *
+	 * @since 9.8.6
+	 * @internal NL14RSP1-1129
+	 * @return void
+	 */
+	public function update_secure_cookie_settings() {
+		if ( ! $this->wpconfig_is_writable() ) {
+			return;
 		}
+
+		$wpconfig_path = $this->wpconfig_path();
+		$wpconfig      = file_get_contents( $wpconfig_path );
+		if ( ! is_string( $wpconfig ) || 'legacy' !== $this->secure_cookie_settings_block_type( $wpconfig ) ) {
+			return;
+		}
+
+		$updated = preg_replace_callback(
+			$this->legacy_secure_cookie_settings_pattern( false ),
+			array( $this, 'replace_legacy_secure_cookie_settings_block' ),
+			$wpconfig
+		);
+		if ( ! is_string( $updated ) || $updated === $wpconfig ) {
+			return;
+		}
+
+		file_put_contents( $wpconfig_path, $updated, LOCK_EX );
+	}
+
+	/**
+	 * Identifies the cookie block, giving active legacy rules priority if both blocks are present.
+	 *
+	 * @since 9.8.6
+	 *
+	 * @param string $wpconfig The contents of wp-config.php.
+	 * @return string 'legacy', 'current' or 'unrecognized'.
+	 */
+	private function secure_cookie_settings_block_type( string $wpconfig ): string {
+		if ( 1 === preg_match( $this->legacy_secure_cookie_settings_pattern( false ), $wpconfig ) ) {
+			return 'legacy';
+		}
+
+		if ( 1 === preg_match( $this->secure_cookie_settings_pattern(), $wpconfig ) ) {
+			return 'current';
+		}
+
+		return 'unrecognized';
+	}
+
+	/**
+	 * Build the replacement block using the original line endings, including any newline after the block.
+	 *
+	 * @since 9.8.6
+	 *
+	 * @param string[] $match The full legacy block and its captured trailing newline.
+	 * @return string
+	 */
+	private function replace_legacy_secure_cookie_settings_block( array $match ): string {
+		$eol = false !== strpos( $match[0], "\r\n" ) ? "\r\n" : "\n";
+
+		return implode( $eol, $this->secure_cookie_settings_lines() ) . ( $match[1] ?? '' );
+	}
+
+	/**
+	 * Builds the cookie settings block, keeping php.ini values if upload progress prevents runtime changes.
+	 *
+	 * @since 9.8.6
+	 * @return string[]
+	 */
+	private function secure_cookie_settings_lines(): array {
+		return array(
+			'//Begin Really Simple Security session cookie settings',
+			"foreach ( array( 'session.cookie_httponly', 'session.cookie_secure', 'session.use_only_cookies' ) as \$rsssl_session_setting ) {",
+			"\ttry {",
+			"\t\t@ini_set( \$rsssl_session_setting, true );",
+			"\t} catch ( \\Error \$rsssl_session_error ) {",
+			"\t\tif ( ! ini_get( 'session.upload_progress.enabled' ) ) {",
+			"\t\t\tthrow \$rsssl_session_error;",
+			"\t\t}",
+			"\t}",
+			'}',
+			'unset( $rsssl_session_setting, $rsssl_session_error );',
+			'//END Really Simple Security cookie settings',
+		);
+	}
+
+	/**
+	 * Get a pattern that matches the current session cookie settings block exactly.
+	 *
+	 * Allows "\n" or "\r\n" line endings and spaces and tabs at the end of a line, because they do not change
+	 * the code. The line ending after the block is captured in group 1 and is empty at the end of the file.
+	 *
+	 * @since 9.8.6
+	 *
+	 * @return string
+	 */
+	private function secure_cookie_settings_pattern(): string {
+		$quoted_lines = array_map(
+			static function ( string $line ): string {
+				return preg_quote( $line, '/' );
+			},
+			$this->secure_cookie_settings_lines()
+		);
+
+		return '/^' . implode( '[ \t]*\r?\n', $quoted_lines ) . '[ \t]*(\r?\n|$)/m';
+	}
+
+	/**
+	 * Matches the legacy SSL and Security cookie blocks, with LF or CRLF line endings.
+	 *
+	 * @since 9.8.6
+	 * @param bool $include_commented Include commented-out settings when removing, but not when migrating.
+	 * @return string
+	 */
+	private function legacy_secure_cookie_settings_pattern( bool $include_commented ): string {
+		$comment = $include_commented ? '(?:\/\/)?' : '';
+
+		return '/^\/\/Begin Really Simple (?:SSL|Security) session cookie settings[ \t]*\r?\n'
+			. $comment . '@ini_set\(\'session\.cookie_httponly\', true\);[ \t]*\r?\n'
+			. $comment . '@ini_set\(\'session\.cookie_secure\', true\);[ \t]*\r?\n'
+			. $comment . '@ini_set\(\'session\.use_only_cookies\', true\);[ \t]*\r?\n'
+			. '\/\/END Really Simple (?:SSL|Security)(?: cookie settings)?[ \t]*(\r?\n|$)/m';
 	}
 
 
@@ -2813,6 +2941,9 @@ class rsssl_admin {
 
 	/**
 	 * Insert secure cookie settings
+	 *
+	 * @since 9.8.6 Writes the block that ignores only the upload progress Error, see secure_cookie_settings_lines().
+	 * @since 9.8.6 Replaces a legacy block that is already set, see update_secure_cookie_settings().
 	 */
 
 	public function insert_secure_cookie_settings() {
@@ -2824,36 +2955,33 @@ class rsssl_admin {
 			return;
 		}
 
+		// Retry the upgrade migration, which skips a wp-config.php that is not writable at that moment. The migration
+		// replaces only active blocks, which already apply to all sites, so this runs before the multisite check.
+		if ( $this->secure_cookie_settings_status() === 'set' ) {
+			$this->update_secure_cookie_settings();
+			return;
+		}
+
 		//if multisite, only on network wide activated setups
 		if ( is_multisite() && ! rsssl_is_networkwide_active() ) {
 			return;
 		}
 
-		//only if cookie settings were not inserted yet
-		if ( $this->secure_cookie_settings_status() !== 'set' ) {
-			$wpconfig_path = $this->wpconfig_path();
-
-			if ( empty( $wpconfig_path ) ) {
-				return;
-			}
-
-			$wpconfig = file_get_contents( $wpconfig_path );
-			if ( '' !== $wpconfig && is_writable( $wpconfig_path ) ) {
-				$rule  = "\n" . '//Begin Really Simple Security session cookie settings' . "\n";
-				$rule .= "@ini_set('session.cookie_httponly', true);" . "\n";
-				$rule .= "@ini_set('session.cookie_secure', true);" . "\n";
-				$rule .= "@ini_set('session.use_only_cookies', true);" . "\n";
-				$rule .= '//END Really Simple Security cookie settings' . "\n";
-
-				$insert_after = '<?php';
-				$pos          = strpos( $wpconfig, $insert_after );
-				if ( false !== $pos ) {
-					$wpconfig = substr_replace( $wpconfig, $rule, $pos + 1 + strlen( $insert_after ), 0 );
-				}
-
-				file_put_contents( $wpconfig_path, $wpconfig, LOCK_EX );
-			}
+		$wpconfig_path = $this->wpconfig_path();
+		if ( empty( $wpconfig_path ) || ! is_writable( $wpconfig_path ) ) {
+			return;
 		}
+
+		$wpconfig     = file_get_contents( $wpconfig_path );
+		$insert_after = '<?php';
+		$pos          = is_string( $wpconfig ) ? strpos( $wpconfig, $insert_after ) : false;
+		if ( false === $pos ) {
+			return;
+		}
+
+		$rule     = implode( "\n", $this->secure_cookie_settings_lines() ) . "\n";
+		$wpconfig = substr_replace( $wpconfig, $rule, $pos + 1 + strlen( $insert_after ), 0 );
+		file_put_contents( $wpconfig_path, $wpconfig, LOCK_EX );
 	}
 
 	/**

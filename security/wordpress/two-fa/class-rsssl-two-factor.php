@@ -74,11 +74,20 @@ class Rsssl_Two_Factor
 
 
     /**
+     * Parts of the REST namespace, passed to the two-factor controllers.
+     */
+    private const REST_VENDOR = 'really-simple-security';
+    private const REST_VERSION = 'v1';
+    private const REST_FEATURE_VERSION = 'v2';
+
+    /**
      * Namespace for plugin rest api endpoints.
+     *
+     * Must match how Rsssl_Abstract_Controller builds its namespace.
      *
      * @var string
      */
-    public const REST_NAMESPACE = 'really-simple-security/v1/two-fa/v2';
+    public const REST_NAMESPACE = self::REST_VENDOR . '/' . self::REST_VERSION . '/two-fa/' . self::REST_FEATURE_VERSION;
 
     /**
      * Keep track of all the password-based authentication sessions that
@@ -112,7 +121,7 @@ class Rsssl_Two_Factor
 		    if ( rsssl_admin_logged_in() ) {
 			    ( new Rsssl_Two_Factor_Admin() );
 		    }
-		    ( new Rsssl_Two_Factor_On_Board_Api() );
+		    ( new Rsssl_Two_Factor_On_Board_Api( self::REST_VENDOR, self::REST_VERSION, self::REST_FEATURE_VERSION ) );
 		    if ( is_user_logged_in() ) {
 			    (Rsssl_Two_Factor_Profile_Settings::get_instance());
 		    }
@@ -141,7 +150,7 @@ class Rsssl_Two_Factor
         if (rsssl_admin_logged_in()) {
             (new Rsssl_Two_Factor_Admin());
         }
-	    ( new Rsssl_Two_Factor_On_Board_Api() );
+	    ( new Rsssl_Two_Factor_On_Board_Api( self::REST_VENDOR, self::REST_VERSION, self::REST_FEATURE_VERSION ) );
         if(is_user_logged_in()) {
 	        Rsssl_Two_Factor_Profile_Settings::get_instance();
         }
@@ -318,8 +327,12 @@ class Rsssl_Two_Factor
 
                 $status = get_user_meta($user->ID, 'rsssl_two_fa_status_email', true);
 
-                // Only allow skipping for users which have 2FA value open.
-                if (isset($_GET['rsssl_two_fa_disable']) && 'open' === $status) {
+                // Only allow skipping for users which have 2FA value open and are not forced to use 2FA.
+                if (
+                    isset( $_GET['rsssl_two_fa_disable'] )
+                    && 'open' === $status
+                    && ! Rsssl_Two_Factor_Settings::is_user_forced_to_use_2fa( $user_id )
+                ) {
                     update_user_meta($user_id, 'rsssl_two_fa_status_email', 'disabled');
                 }
 

@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2.
 msgid ""
 msgstr ""
-"Project-Id-Version: Really Simple Security Pro 9.8.5\n"
+"Project-Id-Version: Really Simple Security Pro 9.8.6\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/really-simple-ssl-pro\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-20T09:09:10+00:00\n"
+"POT-Creation-Date: 2026-12-30T09:23:11+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: really-simple-ssl\n"
@@ -41,7 +41,7 @@ msgstr ""
 
 #: assets/templates/two_fa/expired.php:3
 #: assets/templates/two_fa/onboarding.php:44
-#: class-admin.php:3407
+#: class-admin.php:3535
 #: class-site-health.php:55
 #: core/app/Services/SettingsConfigService.php:63
 #: core/app/Services/SettingsConfigService.php:138
@@ -152,7 +152,7 @@ msgstr ""
 #: assets/templates/two_fa/profile-settings.php:52
 #: assets/templates/two_fa/totp-config.php:23
 #: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-totp.php:661
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1712
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1725
 msgid "Download Backup Codes"
 msgstr ""
 
@@ -209,14 +209,14 @@ msgstr ""
 #: class-admin.php:186
 #: settings/config/menu.php:17
 #: settings/config/menu.php:414
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:263
 #: settings/src/Dashboard/Vulnerabilities/VulnerabilitiesFooter.js:21
 msgid "Settings"
 msgstr ""
 
 #: class-admin.php:191
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Header.js:45
 msgid "Support"
 msgstr ""
@@ -240,7 +240,7 @@ msgid "Dismiss"
 msgstr ""
 
 #: class-admin.php:732
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/TaskElement.js:72
@@ -250,7 +250,7 @@ msgid "View"
 msgstr ""
 
 #: class-admin.php:732
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/build/995.82c3f403aea1b532ac82.js:1
@@ -260,309 +260,309 @@ msgid "More info"
 msgstr ""
 
 #. translators: %1$ and %2$ are replaced with opening and closing a tag containing hyperlink
-#: class-admin.php:1879
+#: class-admin.php:2007
 #, php-format
 msgid "Hi, Really Simple Security has kept your site secure for some time now, awesome! If you have a moment, please consider leaving a review on WordPress.org to spread the word. We greatly appreciate it! If you have any questions or feedback, leave us a %1$smessage%2$s."
 msgstr ""
 
 #. translators: %1$ and %2$ are replaced with opening and closing a tag containing hyperlink
-#: class-admin.php:1886
+#: class-admin.php:2014
 #, php-format
 msgid "Hi, Really Simple Security has kept your site secure for a month now, awesome! If you have a moment, please consider leaving a review on WordPress.org to spread the word. We greatly appreciate it! If you have any questions or feedback, leave us a %1$smessage%2$s."
 msgstr ""
 
-#: class-admin.php:1902
+#: class-admin.php:2030
 msgid "Leave a review"
 msgstr ""
 
-#: class-admin.php:1906
+#: class-admin.php:2034
 msgid "Maybe later"
 msgstr ""
 
-#: class-admin.php:1911
+#: class-admin.php:2039
 msgid "Don't show again"
 msgstr ""
 
-#: class-admin.php:2064
+#: class-admin.php:2192
 msgid "Completed"
 msgstr ""
 
-#: class-admin.php:2065
+#: class-admin.php:2193
 #: pro/class-licensing.php:596
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/MixedContentScan/MixedContentScan.js:72
 msgid "Warning"
 msgstr ""
 
-#: class-admin.php:2066
+#: class-admin.php:2194
 #: pro/class-licensing.php:597
 #: pro/security/wordpress/class-rsssl-geo-block.php:1387
 msgid "Open"
 msgstr ""
 
-#: class-admin.php:2067
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: class-admin.php:2195
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPlugins.js:21
 msgid "Upgrade"
 msgstr ""
 
-#: class-admin.php:2104
+#: class-admin.php:2232
 msgid "No recommended redirect rules detected"
 msgstr ""
 
-#: class-admin.php:2118
+#: class-admin.php:2246
 #: lets-encrypt/class-letsencrypt-handler.php:327
 msgid "(unknown)"
 msgstr ""
 
-#: class-admin.php:2127
+#: class-admin.php:2255
 msgid "Your wp-config.php has to be edited, but is not writable."
 msgstr ""
 
-#: class-admin.php:2128
+#: class-admin.php:2256
 msgid "Set your wp-config.php to writable and reload this page."
 msgstr ""
 
-#: class-admin.php:2129
+#: class-admin.php:2257
 msgid "To safely enable SSL on your server configuration, you should add the following line of code to your wp-config.php"
 msgstr ""
 
-#: class-admin.php:2149
+#: class-admin.php:2277
 msgid "A definition of a site url or home url was detected in your wp-config.php, but the file is not writable."
 msgstr ""
 
-#: class-admin.php:2149
+#: class-admin.php:2277
 msgid "Set your wp-config.php to writable and reload this page"
 msgstr ""
 
-#: class-admin.php:2164
+#: class-admin.php:2292
 msgid "The 'force-deactivate.php' file has to be renamed to .txt. Otherwise your ssl can be deactivated by anyone on the internet"
 msgstr ""
 
-#: class-admin.php:2165
+#: class-admin.php:2293
 #: settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/src/Onboarding/Items/ListItem.js:46
 msgid "Check again"
 msgstr ""
 
-#: class-admin.php:2181
+#: class-admin.php:2309
 msgid "SSL is now activated. Follow the three steps in this article to check if your website is secure"
 msgstr ""
 
-#: class-admin.php:2193
+#: class-admin.php:2321
 msgid "SSL is enabled on your site"
 msgstr ""
 
-#: class-admin.php:2197
+#: class-admin.php:2325
 msgid "SSL is not enabled yet"
 msgstr ""
 
-#: class-admin.php:2214
+#: class-admin.php:2342
 msgid "The wp-config.php file is not writable, and needs to be edited. Please set this file to writable"
 msgstr ""
 
-#: class-admin.php:2218
+#: class-admin.php:2346
 #: class-site-health.php:338
 msgid "No SSL detected"
 msgstr ""
 
-#: class-admin.php:2219
+#: class-admin.php:2347
 msgid "No SSL detected. Use the retry button to check again"
 msgstr ""
 
-#: class-admin.php:2223
-#: class-admin.php:2233
-#: class-admin.php:2248
+#: class-admin.php:2351
+#: class-admin.php:2361
+#: class-admin.php:2376
 msgid "Install SSL certificate"
 msgstr ""
 
-#: class-admin.php:2224
+#: class-admin.php:2352
 msgid "Retry"
 msgstr ""
 
-#: class-admin.php:2229
+#: class-admin.php:2357
 #: core/app/Features/Onboarding/OnboardingStepsGenerator.php:107
 msgid "Could not test certificate"
 msgstr ""
 
-#: class-admin.php:2230
+#: class-admin.php:2358
 msgid "Automatic certificate detection is not possible on your server"
 msgstr ""
 
-#: class-admin.php:2234
+#: class-admin.php:2362
 msgid "Check manually"
 msgstr ""
 
-#: class-admin.php:2239
+#: class-admin.php:2367
 msgid "Your SSL certificate will expire soon"
 msgstr ""
 
 #. translators: %s is replaced with date.
-#: class-admin.php:2242
+#: class-admin.php:2370
 #, php-format
 msgid "SSL certificate will expire on %s."
 msgstr ""
 
 #. translators: %s is replaced with date.
-#: class-admin.php:2242
+#: class-admin.php:2370
 msgid "If your hosting provider auto-renews your certificate, no action is required. Alternatively, you have the option to generate an SSL certificate with Really Simple Security."
 msgstr ""
 
 #. translators: %1$ and %2$s are replaced with the opening and closing tag with link.
-#: class-admin.php:2244
+#: class-admin.php:2372
 #, php-format
 msgid "Depending on your hosting provider, %1$smanual installation%2$s may be required"
 msgstr ""
 
-#: class-admin.php:2249
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: class-admin.php:2377
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/TaskElement.js:66
 msgid "Re-check"
 msgstr ""
 
-#: class-admin.php:2262
+#: class-admin.php:2390
 msgid "Really Simple Security has received no response from the webpage"
 msgstr ""
 
-#: class-admin.php:2269
+#: class-admin.php:2397
 msgid "The mixed content fixer is active, but was not detected on the frontpage"
 msgstr ""
 
-#: class-admin.php:2274
+#: class-admin.php:2402
 msgid "Error occurred when retrieving the webpage"
 msgstr ""
 
-#: class-admin.php:2280
+#: class-admin.php:2408
 msgid "Mixed content fixer not enabled. Enable the option to fix mixed content on your site"
 msgstr ""
 
 #. translators: %s is replaced with the error description.
-#: class-admin.php:2287
+#: class-admin.php:2415
 #, php-format
 msgid "The mixed content fixer could not be detected due to a cURL error: %s. cURL errors are often caused by an outdated version of PHP or cURL and don't affect the front-end of your site. Contact your hosting provider for a fix"
 msgstr ""
 
-#: class-admin.php:2300
+#: class-admin.php:2428
 msgid "301 redirect to https set"
 msgstr ""
 
-#: class-admin.php:2304
+#: class-admin.php:2432
 msgid "No 301 redirect is set. Enable the WordPress 301 redirect in the settings to get a 301 permanent redirect"
 msgstr ""
 
-#: class-admin.php:2319
-#: class-admin.php:2325
+#: class-admin.php:2447
+#: class-admin.php:2453
 msgid "301 .htaccess redirect"
 msgstr ""
 
-#: class-admin.php:2320
+#: class-admin.php:2448
 msgid "The 301 redirect with .htaccess to HTTPS is now enabled"
 msgstr ""
 
-#: class-admin.php:2326
+#: class-admin.php:2454
 msgid "WordPress 301 redirect enabled. We recommend to enable a 301 .htaccess redirect"
 msgstr ""
 
-#: class-admin.php:2333
+#: class-admin.php:2461
 msgid "Enable a .htaccess redirect or PHP redirect in the settings to create a 301 redirect"
 msgstr ""
 
-#: class-admin.php:2338
+#: class-admin.php:2466
 msgid ".htaccess redirect"
 msgstr ""
 
-#: class-admin.php:2340
+#: class-admin.php:2468
 msgid "The .htaccess redirect rules selected by this plugin failed in the test. Set manually or dismiss to leave on PHP redirect"
 msgstr ""
 
-#: class-admin.php:2355
+#: class-admin.php:2483
 msgid "Your site uses Elementor. This can require some additional steps before getting the secure lock"
 msgstr ""
 
-#: class-admin.php:2369
+#: class-admin.php:2497
 msgid "Your site uses Divi. This can require some additional steps before getting the secure lock"
 msgstr ""
 
-#: class-admin.php:2380
+#: class-admin.php:2508
 msgid "See which recommended security headers are not present on your website"
 msgstr ""
 
-#: class-admin.php:2389
+#: class-admin.php:2517
 msgid "Recommended security headers enabled"
 msgstr ""
 
-#: class-admin.php:2400
+#: class-admin.php:2528
 msgid "Implement Two-Factor Authentication or Passkey login"
 msgstr ""
 
-#: class-admin.php:2412
+#: class-admin.php:2540
 #: class-site-health.php:122
 msgid "Protect your login form with Limit Login Attempts"
 msgstr ""
 
-#: class-admin.php:2424
+#: class-admin.php:2552
 msgid "Protect your site with a performant Firewall"
 msgstr ""
 
 #. translators: %s is replaced with the plugin name.
-#: class-admin.php:2436
+#: class-admin.php:2564
 #, php-format
 msgid "We have detected the %s plugin on your website."
 msgstr ""
 
 #. translators: %s is replaced with the plugin name.
-#: class-admin.php:2436
+#: class-admin.php:2564
 msgid "As Really Simple Security handles all the functionality this plugin provides, we recommend to disable this plugin to prevent unexpected behavior"
 msgstr ""
 
-#: class-admin.php:2450
+#: class-admin.php:2578
 msgid "Black Friday sale! Get 40% Off Really Simple Security Pro"
 msgstr ""
 
-#: class-admin.php:2463
+#: class-admin.php:2591
 msgid "Complete email validation and enable notifications to make sure you will receive security warnings"
 msgstr ""
 
-#: class-admin.php:2471
+#: class-admin.php:2599
 msgid "Email address successfully verified"
 msgstr ""
 
-#: class-admin.php:2505
+#: class-admin.php:2633
 msgid "404 errors detected on your homepage. 404 blocking is unavailable, to prevent blocking of legitimate visitors. It is strongly recommended to resolve these errors"
 msgstr ""
 
-#: class-admin.php:3397
+#: class-admin.php:3525
 #, php-format
 msgid "Thank you for being a long-time user! As a token of our gratitude, we want to offer you %s6 months Really Simple Security Pro, 100%% Free!%s"
 msgstr ""
 
-#: class-admin.php:3402
+#: class-admin.php:3530
 msgid "Discover:"
 msgstr ""
 
-#: class-admin.php:3405
+#: class-admin.php:3533
 msgid "Performant Firewall"
 msgstr ""
 
-#: class-admin.php:3406
+#: class-admin.php:3534
 #: settings/config/menu.php:268
 msgid "Advanced Hardening"
 msgstr ""
 
-#: class-admin.php:3408
+#: class-admin.php:3536
 #: core/app/Services/SettingsConfigService.php:85
 #: core/app/Services/SettingsConfigService.php:161
 #: settings/config/menu.php:101
 msgid "Security Headers"
 msgstr ""
 
-#: class-admin.php:3409
+#: class-admin.php:3537
 msgid "And many more powerful Security features.."
 msgstr ""
 
-#: class-admin.php:3412
+#: class-admin.php:3540
 msgid "Claim your 6 Free months"
 msgstr ""
 
@@ -655,9 +655,9 @@ msgstr ""
 #: class-site-health.php:249
 #: class-site-health.php:291
 #: settings/config/fields/vulnerability-detection.php:238
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
-#: settings/src/Dashboard/SslLabs/SslLabs.js:320
+#: settings/src/Dashboard/SslLabs/SslLabs.js:316
 #: settings/src/LetsEncrypt/DnsVerification.js:57
 msgid "Read more"
 msgstr ""
@@ -744,7 +744,7 @@ msgid "Really Simple Security detected an SSL certificate, but has not been conf
 msgstr ""
 
 #: class-site-health.php:334
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/Progress/ProgressFooter.js:25
@@ -1103,7 +1103,7 @@ msgid "Essential security"
 msgstr ""
 
 #: core/app/Features/Onboarding/OnboardingStepsGenerator.php:163
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:145
 msgid "Enable"
 msgstr ""
@@ -1114,7 +1114,7 @@ msgstr ""
 
 #: core/app/Features/Onboarding/OnboardingStepsGenerator.php:185
 #: settings/config/menu.php:786
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPluginsData.js:74
@@ -1131,7 +1131,7 @@ msgstr ""
 #: core/app/Features/Onboarding/OnboardingStepsGenerator.php:223
 #: upgrade/upgrade-to-pro.php:125
 #: upgrade/upgrade-to-pro.php:138
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPluginsData.js:73
 msgid "Install"
 msgstr ""
@@ -1328,7 +1328,7 @@ msgstr ""
 
 #: core/app/Features/Vulnerability/Controllers/PluginController.php:68
 #: settings/config/menu.php:193
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/VulnerabilitiesHeader.js:15
 msgid "Vulnerabilities"
 msgstr ""
@@ -1394,7 +1394,7 @@ msgstr ""
 #: core/app/Features/Vulnerability/Services/VulnerabilityEmailService.php:86
 #: mailer/class-mail.php:33
 #: mailer/class-mail.php:37
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:218
 msgid "Learn more"
 msgstr ""
@@ -1456,7 +1456,7 @@ msgstr ""
 #: core/app/Services/SettingsConfigService.php:25
 #: settings/config/menu.php:198
 #: settings/config/menu.php:203
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Progress/ProgressFooter.js:59
 #: settings/src/Dashboard/Progress/ProgressFooter.js:63
 msgid "Vulnerability scan"
@@ -1483,7 +1483,7 @@ msgstr ""
 #: settings/config/menu.php:573
 #: modal/build/index.dc39341c6b0a7592427c.js:1
 #: modal/src/components/DeactivationModal/DeactivationModal.js:76
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Progress/ProgressFooter.js:45
 #: settings/src/Dashboard/Progress/ProgressFooter.js:49
 msgid "Firewall"
@@ -2575,7 +2575,7 @@ msgid "Widget with mixed content"
 msgstr ""
 
 #: pro/assets/templates/passkey/onboarding.php:14
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:97
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:96
 msgid "Register your Passkey"
 msgstr ""
 
@@ -2593,7 +2593,7 @@ msgid "Please make sure to configure your passkey, access to your account will b
 msgstr ""
 
 #: pro/assets/templates/passkey/onboarding.php:40
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:81
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:80
 msgid "Register Passkey"
 msgstr ""
 
@@ -2709,7 +2709,7 @@ msgid "The file could not be downloaded. The file might not exist, or downloadin
 msgstr ""
 
 #: pro/class-importer.php:499
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Settings/FieldsData.js:185
 msgid "Something went wrong"
 msgstr ""
@@ -3220,7 +3220,7 @@ msgid "Your access has been denied, please contact the webmaster for support"
 msgstr ""
 
 #: pro/security/wordpress/class-rsssl-event-listener.php:444
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:595
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:608
 msgid "Security nonce invalid or expired."
 msgstr ""
 
@@ -3923,7 +3923,7 @@ msgid "Enable Passkey login"
 msgstr ""
 
 #: pro/security/wordpress/passkey/class-rsssl-passkey.php:452
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1732
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1745
 msgid "Failed to create a login nonce."
 msgstr ""
 
@@ -5119,172 +5119,172 @@ msgstr ""
 msgid "Invalid assertion response"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:274
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:270
 msgid "Assertion verified successfully"
 msgstr ""
 
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:291
 #: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:295
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:299
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:322
 #: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:326
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:330
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:336
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:343
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:352
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:332
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:339
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:348
 msgid "An error occurred while processing the request."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:357
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:353
 msgid "You cannot delete your last credential"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:361
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:357
 msgid "Credential deleted successfully"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:363
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:359
 msgid "Failed to delete credential"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:575
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:571
 msgid "Your session may have expired. Please refresh the page and try again."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:579
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:575
 msgid "Passkey registration failed. Please try again."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:583
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:579
 msgid "Your passkey is not registered on this site. Please log in with another method to register your passkey."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:586
+#: pro/security/wordpress/two-fa/controllers/class-rsssl-webauthn-controller.php:582
 msgid "Passkey authentication failed. Please try again."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:69
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:68
 msgid "Log in with Passkey"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:70
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:69
 msgid "WebAuthn is not available on this browser or device."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:71
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:70
 msgid "An unknown error occurred."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:72
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:71
 msgid "Error in response from server."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:73
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:72
 msgid "Passkey not found. Please try again."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:74
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:73
 msgid "Please enter your username to log in with a passkey."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:75
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:74
 msgid "An error occurred during passkey login."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:76
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:75
 msgid "An error occurred during passkey registration."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:77
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:76
 msgid "Passkey login successful."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:78
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:77
 msgid "Passkey Configuration"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:79
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:78
 msgid "Error during assertion."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:80
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:79
 msgid "Click the button below to register your passkey. You will be asked to verify your identity with your device."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:82
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:81
 msgid "Network response was not ok."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:83
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:82
 msgid "Could not complete registration."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:84
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:83
 msgid "USB Security Key"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:85
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:84
 msgid "NFC Device"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:86
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:85
 msgid "Bluetooth Device"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:87
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:86
 msgid "Built-in Authenticator"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:88
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:87
 msgid "Cross-platform Authenticator"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:89
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:88
 msgid "Unknown Device"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:90
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:89
 msgid "Pending..."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:91
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:90
 msgid "Success!"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:92
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:91
 msgid "Failed!"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:93
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:92
 msgid "Logging in..."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:94
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:93
 msgid "Login failed. Please try again."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:95
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:94
 msgid "Or"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:96
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:95
 msgid "No passkey was found and the user needs to login."
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:114
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:113
 msgctxt "Provider label"
 msgid "Passkey"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:145
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:144
 msgid "Validate Using Passkey"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:222
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:221
 #: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-totp.php:587
 #: security/wordpress/two-fa/providers/class-rsssl-two-factor-email.php:589
 msgid "Enabled"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:222
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:221
 #: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-totp.php:590
 #: security/wordpress/two-fa/providers/class-rsssl-two-factor-email.php:589
 #: settings/config/fields/firewall.php:103
@@ -5310,12 +5310,12 @@ msgstr ""
 msgid "Disabled"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:224
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:223
 #: settings/config/menu.php:327
 msgid "Passkey"
 msgstr ""
 
-#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:225
+#: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-passkey.php:224
 msgid "Authenticate via Passkey"
 msgstr ""
 
@@ -5349,12 +5349,12 @@ msgid "Use an authenticator app on your mobile device to generate a code."
 msgstr ""
 
 #: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-totp.php:662
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1713
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1726
 msgid "Key copied"
 msgstr ""
 
 #: pro/security/wordpress/two-fa/providers/class-rsssl-two-factor-totp.php:663
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1714
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1727
 msgid "Could not copy text: "
 msgstr ""
 
@@ -5663,20 +5663,20 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:571
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1509
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:584
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1522
 msgid "Your 2FA grace period expired. Please contact your site administrator to regain access and to configure 2FA."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:600
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:613
 msgid "Security token invalid or expired."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:756
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:769
 msgid "API login for user disabled."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:886
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:899
 #, php-format
 msgid "Warning: There has been %1$s failed login attempt on your account without providing a valid two-factor token. The last failed login occurred %2$s ago. If this wasn't you, you should reset your password."
 msgid_plural "Warning: %1$s failed login attempts have been detected on your account without providing a valid two-factor token. The last failed login occurred %2$s ago. If this wasn't you, you should reset your password."
@@ -5684,46 +5684,46 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: URL to reset password
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:941
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:954
 #, php-format
 msgid "Your password was reset because of too many failed Two Factor attempts. You will need to <a href=\"%s\">create a new password</a> to regain access. Please check your email for more information."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1167
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1180
 msgid "Authentication provider not specified or invalid."
 msgstr ""
 
 #. translators: %s: time delay between login attempts
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1199
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1212
 #, php-format
 msgid "Too many invalid verification codes, you can try again in %s. This limit protects your account against automated attacks."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1256
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1269
 msgid "Invalid verification code."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1445
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1458
 msgid "There have been too many failed two-factor authentication attempts, which often indicates that the password has been compromised. The password has been reset in order to protect the account."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1449
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1462
 msgid "If you are the owner of this account, please check your email for instructions on regaining access."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1456
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1469
 msgid "Password Reset"
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1541
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1554
 msgid "Invalid user."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1568
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1581
 msgid "Your Two-Factor Authentication configuration is corrupted. Please contact your site administrator to regain access."
 msgstr ""
 
-#: security/wordpress/two-fa/class-rsssl-two-factor.php:1629
+#: security/wordpress/two-fa/class-rsssl-two-factor.php:1642
 msgid "Two-Factor Authentication Setup"
 msgstr ""
 
@@ -6226,7 +6226,7 @@ msgstr ""
 #: settings/config/fields/limit-login-attempts.php:206
 #: settings/config/fields/limit-login-attempts.php:266
 #: settings/config/fields/two-fa.php:208
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/SslLabs/SslLabsHeader.js:5
 msgid "Status"
 msgstr ""
@@ -6981,7 +6981,7 @@ msgid "Debugging with Really Simple Security"
 msgstr ""
 
 #: settings/config/menu.php:70
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Header.js:32
 msgid "Let's Encrypt"
 msgstr ""
@@ -7090,7 +7090,7 @@ msgid "Maintain peace of mind with our simple, but effective automated measures 
 msgstr ""
 
 #: settings/config/menu.php:245
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/VulnerabilitiesHeader.js:15
 msgid "Hardening"
 msgstr ""
@@ -7490,7 +7490,7 @@ msgid "Easily improve site security with WordPress Hardening, Two-Factor Authent
 msgstr ""
 
 #: upgrade/upgrade-to-pro.php:149
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPlugins.js:24
 msgid "Installed"
 msgstr ""
@@ -7660,7 +7660,7 @@ msgid "Ignore"
 msgstr ""
 
 #: settings/build/91.b0f863c7b47144cb4cdf.js:1
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/TaskElement.js:68
@@ -7670,22 +7670,22 @@ msgstr ""
 msgid "Fix"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Progress/ProgressBlockHeader.js:37
 msgid "Progress"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Progress/ProgressBlockHeader.js:41
 msgid "All tasks"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Progress/ProgressBlockHeader.js:45
 msgid "Remaining tasks"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/Progress/ProgressBlock.js:41
 #: settings/src/Dashboard/Progress/ProgressBlock.js:47
@@ -7697,86 +7697,86 @@ msgstr ""
 msgid "Loading..."
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Progress/ProgressFooter.js:15
 msgid "SSL"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/995.82c3f403aea1b532ac82.js:1
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Dashboard/Progress/ProgressFooter.js:30
 #: settings/src/Header.js:54
 #: settings/src/Settings/PremiumOverlay.js:9
 msgid "Go Pro"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/SslLabs/SslLabsHeader.js:7
 msgid "Powered by Qualys"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
-#: settings/src/Dashboard/SslLabs/SslLabs.js:255
+#: settings/build/366.473f676fd8255b183cd8.js:1
+#: settings/src/Dashboard/SslLabs/SslLabs.js:251
 msgid "No test started yet"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
-#: settings/src/Dashboard/SslLabs/SslLabs.js:281
+#: settings/build/366.473f676fd8255b183cd8.js:1
+#: settings/src/Dashboard/SslLabs/SslLabs.js:277
 msgid "Not available on localhost"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
-#: settings/src/Dashboard/SslLabs/SslLabs.js:178
+#: settings/build/366.473f676fd8255b183cd8.js:1
+#: settings/src/Dashboard/SslLabs/SslLabs.js:174
 msgid "Cipher strength"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
-#: settings/src/Dashboard/SslLabs/SslLabs.js:317
+#: settings/build/366.473f676fd8255b183cd8.js:1
+#: settings/src/Dashboard/SslLabs/SslLabs.js:313
 msgid "What does my score mean?"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
-#: settings/src/Dashboard/SslLabs/SslLabs.js:326
+#: settings/build/366.473f676fd8255b183cd8.js:1
+#: settings/src/Dashboard/SslLabs/SslLabs.js:322
 msgid "Last check:"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
-#: settings/src/Dashboard/SslLabs/SslLabs.js:333
+#: settings/build/366.473f676fd8255b183cd8.js:1
+#: settings/src/Dashboard/SslLabs/SslLabs.js:329
 msgid "View detailed report on Qualys SSL Labs"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/SslLabs/SslLabsFooter.js:9
 msgid "Continue SSL Health check"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/SslLabs/SslLabsFooter.js:10
 msgid "Check SSL Health"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:35
 msgid "vulnerability"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:36
 msgid "vulnerabilities"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:45
 msgid "update"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:46
 msgid "updates"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:54
 #, js-format
 msgid "You have %s update pending"
@@ -7784,70 +7784,70 @@ msgid_plural "You have %s updates pending"
 msgstr[0] ""
 msgstr[1] ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:60
 msgid "hardening feature"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:61
 msgid "hardening features"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:261
 #, js-format
 msgid "You have %s open %d"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:271
 msgid "Hardening features are configured"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:144
 msgid "Enable vulnerability detection"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:213
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:228
 #, js-format
 msgid "You have %s %d"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Dashboard/TipsTricks/TipsTricksFooter.js:9
 #: settings/src/Header.js:30
 msgid "Documentation"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPluginsHeader.js:6
 msgid "Other Plugins"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPluginsData.js:75
 #: settings/src/LetsEncrypt/Activate.js:89
 msgid "Activating..."
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPluginsData.js:76
 #: settings/src/Dashboard/OtherPlugins/OtherPluginsData.js:77
 msgid "Downloading..."
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/src/Dashboard/DashboardPage.js:47
 msgid "Tips & Tricks"
 msgstr ""
 
-#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/366.473f676fd8255b183cd8.js:1
 #: settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/TaskElement.js:48
@@ -8770,86 +8770,86 @@ msgstr ""
 msgid "Collapse all"
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Onboarding/OnboardingData.js:83
 msgid "Updating email preferences.."
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Onboarding/OnboardingData.js:130
 #, js-format
 msgid "Installing %d..."
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Onboarding/OnboardingData.js:136
 #, js-format
 msgid "Activating %d..."
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Onboarding/OnboardingData.js:202
 msgid "Re-checking SSL certificate, please wait..."
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Settings/FieldsData.js:183
 msgid "Saving settings..."
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/Settings/FieldsData.js:184
 #: settings/src/Settings/FieldsData.js:208
 #: settings/src/Settings/FieldsData.js:292
 msgid "Settings saved"
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:13
 msgid "Please check if security settings on the server or a plugin is blocking the requests from Really Simple Security."
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:21
 msgid "The Really Simple Security Rest API is disabled."
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:23
 msgid "The Really Simple Security Rest API returned a not found."
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:25
 msgid "The Really Simple Security Rest API returned a 403 forbidden error."
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:36
 msgid "A problem was detected during the loading of the settings"
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:42
 msgid "The request returned the following errors:"
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:44
 msgid "Response code:"
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:45
 msgid "Status code:"
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:46
 msgid "Server response:"
 msgstr ""
 
-#: settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/build/index.ded728fc30db8faa7d7a.js:1
 #: settings/src/utils/Error.js:49
 msgid "More information"
 msgstr ""

@@ -122,9 +122,13 @@
         gap: var(--rsp-spacing-xxs);
       }
     }
+    .rsssl-score-container {
+      max-width: 100%;
+    }
     .rsssl-score-snippet {
       max-width: 100%;
       overflow: hidden;
+      white-space: nowrap;
       text-overflow: ellipsis;
       height: 18px;
       line-height: 18px;
@@ -133,11 +137,6 @@
       border-radius: var(--rsp-border-radius-xs);
       color: var(--rsp-text-color);
       text-align: left;
-      &.rsssl-hover {
-        height:initial;
-        //white-space: nowrap;
-        line-height:initial;
-      }
 
       &.rsssl-test-inactive {
         background-color: var(--rsp-grey-200);

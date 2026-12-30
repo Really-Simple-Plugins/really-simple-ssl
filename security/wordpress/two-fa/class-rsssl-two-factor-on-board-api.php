@@ -24,26 +24,21 @@ use RSSSL\Security\WordPress\Two_Fa\Providers\Rsssl_Two_Factor_Provider_Interfac
 class Rsssl_Two_Factor_On_Board_Api {
 
 	/**
-	 * The namespace for the API routes.
+	 * Registers the base and provider onboarding REST controllers.
 	 *
-	 * @package really-simple-security/v1/two_fa
+	 * @param string $vendor REST vendor prefix, e.g. 'really-simple-security'.
+	 * @param string $version REST API version, e.g. 'v1'.
+	 * @param string $feature_version Feature version, e.g. 'v2'.
 	 */
-	public const NAMESPACE = 'really-simple-security/v1/two-fa/v2';
-
-	/**
-	 * Initializes the object and registers API routes.
-	 *
-	 * @return void
-	 */
-	public function __construct() {
+	public function __construct( string $vendor, string $version, string $feature_version ) {
         // get the correct loader
         $loader = Rsssl_Provider_Loader::get_loader();
 
-        new Rsssl_Base_Controller('really-simple-security', 'v1', 'v2');
+        new Rsssl_Base_Controller( $vendor, $version, $feature_version );
 
-        foreach ($loader::available_providers() as $provider ) {
+        foreach ( $loader::available_providers() as $provider ) {
             /** @var Rsssl_Two_Factor_Provider_Interface $provider */
-            $provider::start_controller('really-simple-security', 'v1', 'v2');
+            $provider::start_controller( $vendor, $version, $feature_version );
         }
 	}
 }
