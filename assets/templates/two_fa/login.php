@@ -1,6 +1,9 @@
 <?php
 login_header();
 
+if ( ! empty( $error_msg ) ) {
+    echo '<div id="login_error" class="notice notice-error"><p>' . esc_html( $error_msg ) . '</p></div>';
+}
 \RSSSL\Security\WordPress\Two_Fa\Rsssl_Two_Factor::maybe_show_last_login_failure_notice( $user );
 if ( get_class($provider_class) === 'RSSSL\\Security\\WordPress\\Two_Fa\\Providers\\Rsssl_Two_Factor_Email' ) {
     \RSSSL\Security\WordPress\Two_Fa\Providers\Rsssl_Two_Factor_Email::maybe_show_email_resend_notice( $user );
